@@ -225,11 +225,11 @@ int main() {
 > Auto-refreshed daily from my public GitHub work.
 
 <!-- ACTIVITY:START -->
+- **[`mkbantu.github.io`](https://github.com/mkbantu/mkbantu.github.io)** — HTML · Replace terminal screenshots with clear real captures · Dec 7, 2026
 - **[`computer-Engineering-university-of-Rwanda-Notes`](https://github.com/mkbantu/computer-Engineering-university-of-Rwanda-Notes)** — Rich Text Format · one to many Relationship · Dec 4, 2026
 - **[`C--_Game`](https://github.com/mkbantu/C--_Game)** — C++ · Update README.md · Dec 3, 2026
 - **[`Django-study`](https://github.com/mkbantu/Django-study)** — HTML · start with form and authentication · Nov 19, 2026
 - **[`C--__course`](https://github.com/mkbantu/C--__course)** — C++ · studying template · Nov 12, 2026
-- **[`video-montage`](https://github.com/mkbantu/video-montage)** — Python · A Python + FFmpeg tool that reads a folder of videos, cuts · Nov 12, 2026
 <!-- ACTIVITY:END -->
 
 ---
