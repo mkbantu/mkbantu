@@ -225,8 +225,8 @@ int main() {
 > Auto-refreshed daily from my public GitHub work.
 
 <!-- ACTIVITY:START -->
+- **[`C--_Game`](https://github.com/mkbantu/C--_Game)** — C++ · updating puzzle feature · Dec 9, 2026
 - **[`computer-Engineering-university-of-Rwanda-Notes`](https://github.com/mkbantu/computer-Engineering-university-of-Rwanda-Notes)** — TeX · mamny to mnay · Dec 8, 2026
-- **[`C--_Game`](https://github.com/mkbantu/C--_Game)** — C++ · Update · Dec 7, 2026
 - **[`mkbantu.github.io`](https://github.com/mkbantu/mkbantu.github.io)** — HTML · Refresh home screenshot after the bigger brand · Dec 7, 2026
 - **[`Django-study`](https://github.com/mkbantu/Django-study)** — HTML · start with form and authentication · Nov 19, 2026
 - **[`C--__course`](https://github.com/mkbantu/C--__course)** — C++ · studying template · Nov 12, 2026
